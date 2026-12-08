@@ -1,0 +1,142 @@
+{
+ "table": [
+  {
+   "model": "cnn",
+   "grp": 69.354,
+   "off": 96.819,
+   "off_unseen": 93.446,
+   "inflation_off_minus_grp": 27.465
+  },
+  {
+   "model": "convnext",
+   "grp": 68.555,
+   "off": 97.252,
+   "off_unseen": 93.82,
+   "inflation_off_minus_grp": 28.698
+  },
+  {
+   "model": "swin",
+   "grp": 70.516,
+   "off": 96.819,
+   "off_unseen": 94.007,
+   "inflation_off_minus_grp": 26.303
+  },
+  {
+   "model": "tomswinnet",
+   "grp": 71.605,
+   "off": 96.746,
+   "off_unseen": 93.446,
+   "inflation_off_minus_grp": 25.141
+  }
+ ],
+ "detail": [
+  {
+   "model": "cnn",
+   "setting": "grp",
+   "acc": 0.69354,
+   "sd": 0.03053,
+   "f1": 0.59651,
+   "n": 459,
+   "seeds": 3
+  },
+  {
+   "model": "cnn",
+   "setting": "off",
+   "acc": 0.96819,
+   "sd": 0.00697,
+   "f1": 0.95951,
+   "n": 461,
+   "seeds": 3
+  },
+  {
+   "model": "cnn",
+   "setting": "off_unseen",
+   "acc": 0.93446,
+   "sd": 0.01973,
+   "f1": 0.50207,
+   "n": 178,
+   "seeds": 3
+  },
+  {
+   "model": "convnext",
+   "setting": "grp",
+   "acc": 0.68555,
+   "sd": 0.00454,
+   "f1": 0.56909,
+   "n": 459,
+   "seeds": 3
+  },
+  {
+   "model": "convnext",
+   "setting": "off",
+   "acc": 0.97252,
+   "sd": 0.00663,
+   "f1": 0.97175,
+   "n": 461,
+   "seeds": 3
+  },
+  {
+   "model": "convnext",
+   "setting": "off_unseen",
+   "acc": 0.9382,
+   "sd": 0.01124,
+   "f1": 0.56929,
+   "n": 178,
+   "seeds": 3
+  },
+  {
+   "model": "swin",
+   "setting": "grp",
+   "acc": 0.70516,
+   "sd": 0.03349,
+   "f1": 0.58298,
+   "n": 459,
+   "seeds": 3
+  },
+  {
+   "model": "swin",
+   "setting": "off",
+   "acc": 0.96819,
+   "sd": 0.00762,
+   "f1": 0.95564,
+   "n": 461,
+   "seeds": 3
+  },
+  {
+   "model": "swin",
+   "setting": "off_unseen",
+   "acc": 0.94007,
+   "sd": 0.01414,
+   "f1": 0.52597,
+   "n": 178,
+   "seeds": 3
+  },
+  {
+   "model": "tomswinnet",
+   "setting": "grp",
+   "acc": 0.71605,
+   "sd": 0.02093,
+   "f1": 0.60593,
+   "n": 459,
+   "seeds": 3
+  },
+  {
+   "model": "tomswinnet",
+   "setting": "off",
+   "acc": 0.96746,
+   "sd": 0.00217,
+   "f1": 0.96045,
+   "n": 461,
+   "seeds": 3
+  },
+  {
+   "model": "tomswinnet",
+   "setting": "off_unseen",
+   "acc": 0.93446,
+   "sd": 0.01169,
+   "f1": 0.45892,
+   "n": 178,
+   "seeds": 3
+  }
+ ]
+}
